@@ -147,10 +147,11 @@ there, move that file into `other\`.
 ```
 .venv2\Scripts\python.exe exam\test_identity.py
 ```
-Current model (21 Nov): **praney 30/30, vivek 49/57, and no wrong names**. The misses are photos where the
-face is dark, turned away or tiny → shown as "other person" (the safe answer: a wrong name = 0 points).
-On our own phone videos: vivek standing facing the camera = **vivek 1.00 in 361/367 frames**; classmates
-(also in light-blue hoodies) = "other person".
+Current model (14 Dec): **praney 44/44, vivek 46/54, and no wrong names** (Test photos never trained on).
+The vivek misses are photos where the face is dark, turned away or tiny → shown as "other person" (the safe
+answer: a wrong name = 0 points). Friends standing next to Praney in the new photos → "other person".
+**Keep Train and Test separate:** never put the same shot in both (an iPhone `IMG_E1234` is the edited copy of
+`IMG_1234`), and keep photos taken seconds apart in the same folder.
 
 **E. Label a video or photos** (box + `vivek 0.97` / `praney 0.95` / `other person`)
 ```
